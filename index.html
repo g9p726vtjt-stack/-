@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Разпознаване на емоции</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>Лицево разпознаване на емоции</h1>
+  <div class="stage">
+    <video id="video" autoplay muted playsinline hidden></video>
+    <img id="img" hidden alt="">
+    <canvas id="overlay"></canvas>
+  </div>
+  <div class="row">
+    <button id="camBtn">Старт на камерата</button>
+    <label class="btn">Качи снимка<input type="file" id="file" accept="image/*"></label>
+  </div>
+  <div id="status">Зареждане на модела…</div>
+  <div class="big" id="top"></div>
+  <div id="bars"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@vladmandic/face-api@1.7.12/dist/face-api.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
